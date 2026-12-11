@@ -9,6 +9,7 @@ Pasta de trabalho de edição de vídeo. Fale comigo em português, de forma inf
 | `premiere-base` | Qualquer trabalho no Premiere pelo MCP Bridge. Carregue junto com as outras |
 | `decupagem` | Primeira etapa de todo vídeo que chega só com bruto: tira retakes, deixa todo o conteúdo, entrega numa sequência nova |
 | `edicao-base` | Método de edição: cliente novo (bruto + referências → brief → v1 → revisões → vira skill), área segura do vertical, checagem de corte, som, entrega para redes |
+| `montagem-cobertura` | Vídeo de takes soltos sem talking head nem roteiro: recap na batida, só imagens para VO depois, VO sobre cobertura, institucional observacional |
 
 Quando eu aprovar uma regra nova ("isso é regra"), grave na skill (`references/aprendizado.md`), não só na memória.
 

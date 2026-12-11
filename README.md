@@ -7,6 +7,7 @@ Skills para editar no **Adobe Premiere Pro** com o **Claude Code** (app do Claud
 | `premiere-base` | Fundação técnica: conectar no Premiere pelo MCP Bridge, ler a timeline, colocar clipes sem apagar vizinhos, efeitos, keyframes com ease, e um caderno com dezenas de armadilhas já resolvidas (`references/tecnico.md`) |
 | `decupagem` | Tira retakes, falsos começos e bastidor do bruto, corta em cima da palavra sem respiro e monta numa sequência nova. Aprende com o seu ajuste (`comparar`) |
 | `edicao-base` | Método: cliente novo (bruto + referências → brief com números → v1 → revisões → skill do cliente), área segura do vertical, checagem de corte (`checar_cortes.py`), sound design e níveis, entrega para redes |
+| `montagem-cobertura` | Vídeo feito de takes soltos, sem talking head nem roteiro: recap de evento na batida, "só imagens" que recebe voice over depois, VO sobre cobertura, institucional observacional, lista com rótulos. Inventário com folha de contato e avisos, detecção de BPM/compasso/drop, plano conferido (takes parecidos, vão, lasca) e colocação no Premiere |
 
 Cada skill tem um `SKILL.md` (o que o Claude lê primeiro) e sub-skills em `references/` (lidas quando precisa) e `scripts/` (ferramentas prontas).
 
@@ -47,5 +48,6 @@ git -C ~/kit-edicao-claude pull
 
 - "Decupa os brutos dessa pasta" → `decupagem` monta `Nome_decupagem_Claude` na timeline.
 - "Esse cliente é novo, aqui estão 3 referências" → `edicao-base` estuda, escreve o brief e espera seu ok.
+- "Monta um recap de 40 s na batida com os takes dessa pasta" → `montagem-cobertura` faz inventário, acha a batida, mostra o plano com folha de contato e só depois coloca na timeline.
 - "Confere os cortes da sequência" → `checar_cortes.py` aponta palavra comida, pausa morta e retake que escapou.
 - Quando você corrigir algo e disser "isso é regra", o Claude grava na skill. É assim que o kit vira o seu jeito de editar.
